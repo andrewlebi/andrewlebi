@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/8468d735-f960-4e94-9908-15e784481fd1" width="1750" alt="repo-banner">
 </p>
 
-<h3 align="center">Languages</h3>
+<h3 align="center">Languages:</h3>
 <p align="center">
   <a href="https://www.python.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/>
@@ -18,7 +18,7 @@
   </a>
 </p>
 
-<h3 align="center">Libraries &amp; Frameworks</h3>
+<h3 align="center">Libraries &amp; Frameworks:</h3>
 <p align="center">
   <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" title="Pandas" width="40" height="40"/>
@@ -52,7 +52,7 @@
   </a>
 </p>
 
-<h3 align="center">Databases</h3>
+<h3 align="center">Databases:</h3>
 <p align="center">
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40"/>
